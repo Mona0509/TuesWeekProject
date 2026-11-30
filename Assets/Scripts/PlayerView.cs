@@ -9,6 +9,7 @@ public class PlayerView : MonoBehaviour
 
     [Scene]
     [SerializeField] private string sceneName;
+    [SerializeField] LayerMask layerMask;
 
 
 
@@ -38,28 +39,9 @@ public class PlayerView : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        if(collision.gameObject.tag == "Enemy")
+        if(collision.gameObject.layer == layerMask)
         {
             SceneManager.LoadScene(sceneName);
         }
     }
 }
-
-/*
- * Nav機能、メモ
- * 
- * SamplePosition_ 
- * クリック位置にNavのマップが登録されているか確認
- * (クリックした位置、調べた結果、探す範囲、(仮)対象エリア)
- * 
- * NavMesh.AllArear_ シーン上にあるすべてのNavマップが対象になる
- * 
- * SetDestination_　移動先の設定関数
- * 
- * NavMeshHit_ NavMeshのマップ上のどこで見つかったかの情報結果まとめ？
- * _position 見つかった座標
- * _normal 見つかったベクトル
- * _distance 見つかった位置までの距離？(マウスクリック位置からMeshマップ場の位置までの距離)
- * _hit Meshマップ場で有効な位置だったか
- * 
- */
