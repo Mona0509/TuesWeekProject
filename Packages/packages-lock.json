@@ -19,11 +19,10 @@
       "hash": "33356da2c43fa28397192baee70910c978e3169f"
     },
     "com.cyanilux.shadergraph-variables": {
-      "version": "https://github.com/Cyanilux/ShaderGraphVariables.git",
+      "version": "file:com.cyanilux.shadergraph-variables",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "d572240f66ffed31a509002e5cd50b38e6ee1fbf"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.cysharp.unitask": {
       "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
